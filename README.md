@@ -29,7 +29,7 @@ You can find the mod's config file "HeightsBeta.config" in the ".minecraft\confi
 ## Compatibility
 - Compatible with [OptiFine_HD_G](https://mcarchive.net/mods/optifine?gvsn=b1.7.3), and [OptiFine_HD_S_G](https://optifine.net/adloadx?f=beta_OptiFine_1.7.3_HD_S_G.zip) for beta 1.7.3.
 - Compatible with BetaTweaks 1.2.2
-- Compatible with my other mods: [RedstoneRefresh](https://github.com/Asothin/RedstoneRefresh).
+- Compatible with my other mods: [RedstoneRefresh](https://github.com/Asothin/RedstoneRefresh), and [DistantBeta](https://github.com/Asothin/MinecraftDistantBeta).
 - The mod should accept most blocks from various mods, but I can't guarantee compatibility, especially at y-level 127 (Vanilla's old maximum height, that normally only accepts specific blocks).
 ## Limitations
 Turning the mod off with a door or extended piston placed at y-level 127-128, will leave only half of the block on world load.
