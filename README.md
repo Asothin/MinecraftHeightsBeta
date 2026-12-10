@@ -1,4 +1,4 @@
-# MinecraftHeightsBeta
+# Minecraft Heights Beta
 Minecraft Beta 1.7.3 ModLoader single player and server mod that increases build height to 255 in the Overworld.
 ## Disclaimer
 This mod was made with Claude Sonnet 5.5. 
